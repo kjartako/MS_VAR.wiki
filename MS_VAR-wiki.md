@@ -24,9 +24,9 @@ Only the emphasized inputs are subject to user specification, for which the rest
 * **nu** - Wishart degrees of freedom.
 
 ### User inputs spesific for the LKJ correlation prior, with inverse-gamma prior for the variances
-real **eta** - LKJ hyperparameter
-real **gamma_alpha** - Inverse gamma hyperparameter (shape)
-real **gamma_beta** - Inverse gamma hyperparameter (scale)
+**eta** - LKJ hyperparameter
+**gamma_alpha** - Inverse gamma hyperparameter (shape)
+**gamma_beta** - Inverse gamma hyperparameter (scale)
 
 
 # Example files
